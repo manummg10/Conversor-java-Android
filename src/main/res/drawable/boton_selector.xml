@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Cuando el botón está presionado -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#3F51B5"/> <!-- Color al presionar -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+    <!-- Cuando el botón está normal -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#1E88E5"/> <!-- Color normal -->
+            <corners android:radius="12dp"/>
+        </shape>
+    </item>
+
+</selector>

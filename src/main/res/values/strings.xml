@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">ConversiónUnidades</string>
+    <string name="introduce_numero">Introduce un número</string>
+    <string name="valor_no_valido">Valor no válido</string>
+    <string name="selecciona_opcion">Selecciona una opción</string>
+    <string name="resultado_con_valor">Resultado: %1$.1f</string>
+    <string name="resultado">Resultado:</string>
+    <string name="conversion_guardada">Conversión guardada</string>
+    <string name="no_hay_datos">No hay datos guardados</string>
+</resources>
